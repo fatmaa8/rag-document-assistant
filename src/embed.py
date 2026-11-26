@@ -3,6 +3,7 @@ from functools import lru_cache
 from sentence_transformers import SentenceTransformer
 
 MODEL_NAME = "all-MiniLM-L6-v2"  # 384 dimensions, free, runs locally
+EMBEDDING_DIM = 384
 
 @lru_cache(maxsize=1)
 def get_model() -> SentenceTransformer:

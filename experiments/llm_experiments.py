@@ -1,7 +1,7 @@
 
-from src.llm import client
+from src.llm import MODEL, get_client
 
-MODEL = "openai/gpt-oss-20b"
+client = get_client()
 
 
 def run_experiment(system_prompt, user_prompt):
