@@ -1,0 +1,1 @@
+A git commit saves a snapshot of your changes. Use git add to stage files, then git commit -m with a clear message.

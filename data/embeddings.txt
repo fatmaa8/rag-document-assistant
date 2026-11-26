@@ -1,0 +1,1 @@
+An embedding turns text into a list of numbers. Texts with similar meaning get vectors that are close together.

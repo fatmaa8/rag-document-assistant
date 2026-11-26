@@ -1,0 +1,1 @@
+Retrieval-augmented generation finds relevant documents first, then gives them to an LLM so it can answer using that context.

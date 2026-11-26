@@ -1,0 +1,1 @@
+Docker packages an app and its dependencies into a container so it runs the same way on any machine.

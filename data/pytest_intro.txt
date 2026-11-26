@@ -1,0 +1,1 @@
+Pytest finds functions that start with test_ and runs them. A test passes when its assert statements are true.

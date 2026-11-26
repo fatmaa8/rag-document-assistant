@@ -1,0 +1,1 @@
+A vector database stores embeddings and quickly finds the ones most similar to a query vector.

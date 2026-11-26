@@ -1,0 +1,1 @@
+A virtual environment keeps the packages of one Python project separate from others. Create it with python -m venv .venv.
